@@ -1,0 +1,25 @@
+{
+  "name": "[Your Name]",
+  "university": "[University]",
+  "program": "[Program]",
+  "linkedin": "https://www.linkedin.com/in/[handle]",
+  "tracks": ["ai", "swe", "hardware"],
+  "ai_stages": [
+    { "id": "ml", "summary": "[strongest ML project and result]" },
+    { "id": "training", "summary": "[N] models trained from scratch, #[X] of [N] in [competition]" },
+    { "id": "fine-tuning", "summary": "[base model] tuned for [task], [+X%] on [eval]" },
+    { "id": "serving", "summary": "vLLM contribution, in progress" }
+  ],
+  "experience": [
+    { "role": "[Role]", "org": "[Company]", "city": "Toronto", "start": "[YYYY]", "end": "now" }
+  ],
+  "resumes": [
+    { "track": "ai", "text": "/api/resume/ai.txt", "pdf": "[url]" },
+    { "track": "swe", "text": "/api/resume/swe.txt", "pdf": "[url]" },
+    { "track": "hardware", "text": "/api/resume/hardware.txt", "pdf": "[url]" }
+  ],
+  "endpoints": {
+    "resume": "GET /api/resume/{track}.txt",
+    "fit": "POST /api/fit {\"job_description\": \"...\"}"
+  }
+}

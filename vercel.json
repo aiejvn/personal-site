@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/resume/:file", "destination": "/resumes/:file" },
+    { "source": "/api/site.json", "destination": "/data/site.json" },
+    { "source": "/((?!api/|resumes/|data/|assets/|llms.txt|favicon.svg).*)", "destination": "/index.html" }
+  ]
+}

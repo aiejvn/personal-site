@@ -1,0 +1,12 @@
+# [Your Name]
+> [University] · [Program]. Trains, fine-tunes and serves language models. Also SWE and hardware.
+
+## Read
+- /api/site.json: profile, experience, stages, resumes
+- /api/resume/ai.txt: AI resume, plain text
+- /api/resume/swe.txt: SWE resume, plain text
+- /api/resume/hardware.txt: hardware resume, plain text
+
+## Act
+- POST /api/fit with {"job_description": "..."}: best-fitting resume and each requirement matched to evidence
+- /mcp: MCP server with get_resume and check_fit (planned)

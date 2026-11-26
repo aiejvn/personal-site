@@ -1,0 +1,12 @@
+[YOUR NAME]
+[University] · [Program] · [Year]
+[email] · linkedin.com/in/[handle]
+
+HARDWARE RESUME
+
+EXPERIENCE
+[Role], [Company] ([YYYY]–[YYYY])
+- [One line on the hardware or firmware.]
+
+PROJECTS
+- [Board / device]: [MCU, language, result]

@@ -1,0 +1,12 @@
+[YOUR NAME]
+[University] · [Program] · [Year]
+[email] · linkedin.com/in/[handle]
+
+SWE RESUME
+
+EXPERIENCE
+[Role], [Company], Toronto ([YYYY]–now)
+- [One line on what you shipped.]
+
+PROJECTS
+- [Project]: [what it does, stack, result]

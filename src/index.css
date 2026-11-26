@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "@fontsource/anton/400.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/800.css";
+@import "@fontsource/jetbrains-mono/400.css";
+
+@theme {
+  --font-display: "Anton", "Impact", sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-ink: #0b0b0b;
+  --color-paper: #efe8d6;
+  --color-line: #2a2a2a;
+  --color-muted: #8a8578;
+  --color-soft: #a8a295;
+  --color-body: #d8d2c4;
+  --color-ai: #ffe600;
+  --color-swe: #ff2e88;
+  --color-hw: #efe8d6;
+  --color-agent: #7dd3fc;
+}
+
+html { background: #0b0b0b; }
+::selection { background: var(--acc, #ffe600); color: #0b0b0b; }
+a:focus-visible, button:focus-visible, textarea:focus-visible { outline: 2px solid var(--acc, #ffe600); outline-offset: 3px; }
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.fade-up { animation: fade-up .6s ease both; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

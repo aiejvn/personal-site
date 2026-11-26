@@ -1,0 +1,14 @@
+[YOUR NAME]
+[University] · [Program] · [Year]
+[email] · linkedin.com/in/[handle]
+
+AI RESUME
+
+EXPERIENCE
+[Role], [Company], Toronto ([YYYY]–now)
+- [One line on what you did.]
+
+LLM WORK
+- Training: [N] models from scratch, #[X] of [N] in [competition]
+- Fine-tuning: [base model] for [task], [+X%] on [eval]
+- Serving: vLLM contribution ([status])
