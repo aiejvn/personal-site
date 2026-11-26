@@ -22,3 +22,5 @@ npm run dev
 | Site data for agents | `public/data/site.json` → `/api/site.json`, plus `public/llms.txt` |
 | Fit-check endpoint | `api/fit.js` → `POST /api/fit` |
 | Rewrites | `vercel.json` (mirrored for local dev in `vite.config.js`) |
+
+Design doc: https://claude.ai/artifact/HvYH96zFJbxsGUDTfQRnsr
